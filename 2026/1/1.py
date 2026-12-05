@@ -1,7 +1,7 @@
 from collections import Counter
 import math
 
-with open("input1.txt") as f:
+with open("sample.txt") as f:
     lns = f.read().splitlines()
  
 def part1(lns):
@@ -13,7 +13,7 @@ def part1(lns):
     )
     print(res)
 
-def part2():
+def part2(lns):
     res = math.prod(
         [
             int(mc)
